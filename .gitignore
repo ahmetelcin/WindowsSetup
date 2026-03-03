@@ -1,0 +1,19 @@
+# Windows image files
+*.db
+
+# Temporary files & Logs
+*.log
+*.tmp
+*.bak
+*_Log_*.txt
+
+# Ignore OS files
+desktop.ini
+Thumbs.db
+$RECYCLE.BIN/
+
+# Ignore translation extraction scripts as they are only used for development
+translate*.py
+extract.py
+strings.json
+WindowsSetup2.ps1
