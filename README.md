@@ -29,17 +29,22 @@ A powerful, interactive, and bilingual (English/Turkish) post-installation optim
 ## 🚀 Usage
 
 ### Option 1: Quick Run (No Download Required)
+
 Open PowerShell as Administrator and run the following command directly:
+
 ```powershell
-irm https://raw.githubusercontent.com/username/Windows-Setup-Script/main/WindowsSetup.ps1 | iex
+irm https://raw.githubusercontent.com/ahmetelcin/WindowsSetup/main/WindowsSetup.ps1 | iex
 ```
-*(Replace `username/Windows-Setup-Script` with your actual repository link)*
+
+*(Replace `ahmetelcin/WindowsSetup` with your actual repository link)*
 
 ### Option 2: Download & Run
+
 1. Download the `WindowsSetup.ps1` file.
 2. Open PowerShell as Administrator.
 3. Change directory to where you downloaded the file: `cd C:\path\to\script`
 4. Bypass Execution Policy for the session and run the script:
+
 ```powershell
 Set-ExecutionPolicy Bypass -Scope Process -Force
 .\WindowsSetup.ps1
@@ -48,6 +53,7 @@ Set-ExecutionPolicy Bypass -Scope Process -Force
 ## 🎮 Interface & Navigation
 
 Once you run the script, you are greeted with a language choice, followed by the Main Menu:
+
 - Enter a number (`1` to `8`) to explore a specific category.
 - Enter `A` to run **ALL** menus sequentially (the script will still ask you what to apply in each category).
 - In each submenu, you will be prompted with three options:
@@ -62,5 +68,6 @@ Once you run the script, you are greeted with a language choice, followed by the
 All actions are logged in the same directory as the script with a timestamp, e.g., `WindowsSetup_Log_20260303_135242.txt`.
 
 ## ⚠️ Disclaimer
+
 
 While this script provides a System Restore point by default, you use this at your own risk. Deep privacy and registry modifications might break certain specific features depending on your Windows Edition. Open source software is provided "as is". Always review the code before running it!
